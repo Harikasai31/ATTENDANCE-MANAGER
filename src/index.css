@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.app-container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.student-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: #fafafa;
+  border: 1px solid #eee;
+}
+
+.student-info {
+  flex: 1;
+}
+
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-none {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.status-present {
+  background-color: #c8e6c9;
+  color: #256029;
+}
+
+.status-absent {
+  background-color: #ffcdd2;
+  color: #b71c1c;
+}
+
+button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+button.present-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+button.absent-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+button.reset-btn {
+  background-color: #1976d2;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.summary {
+  margin: 14px 0;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+}
